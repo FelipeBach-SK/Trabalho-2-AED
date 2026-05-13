@@ -1,3 +1,5 @@
+package ATV2;
+
 import java.util.Scanner;
 
 public class MainATV2 {
@@ -8,7 +10,7 @@ public class MainATV2 {
         int opcao;
 
         do {
-            System.out.println("--- PLAYLIST ---");
+            System.out.println("1--- PLAYLIST ---");
             System.out.println("1 - Adicionar música");
             System.out.println("2 - Próxima música");
             System.out.println("3 - Música anterior");

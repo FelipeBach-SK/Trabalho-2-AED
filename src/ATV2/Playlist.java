@@ -1,3 +1,5 @@
+package ATV2;
+
 public class Playlist {
     private NoDuplo inicio;
     private NoDuplo fim;
@@ -42,7 +44,7 @@ public class Playlist {
             System.out.println("\n▶️ Tocando:");
             System.out.println(atual.musica);
         } else {
-            System.out.println("Playlist vazia.");
+            System.out.println("ATV2.Playlist vazia.");
         }
     }
 
@@ -51,7 +53,7 @@ public class Playlist {
         NoDuplo temp = inicio;
 
         if (temp == null) {
-            System.out.println("Playlist vazia.");
+            System.out.println("ATV2.Playlist vazia.");
             return;
         }
 
@@ -104,7 +106,7 @@ public class Playlist {
             }
         }
 
-        System.out.println("Playlist ordenada por título.");
+        System.out.println("ATV2.Playlist ordenada por título.");
     }
 
     // Ordenar por artista
@@ -121,6 +123,6 @@ public class Playlist {
             }
         }
 
-        System.out.println("Playlist ordenada por artista.");
+        System.out.println("ATV2.Playlist ordenada por artista.");
     }
 }

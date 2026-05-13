@@ -1,3 +1,5 @@
+package ATV1;
+
 import java.util.Scanner;
 
 public class MainATV1 {
@@ -10,10 +12,10 @@ public class MainATV1 {
         int opcao;
 
         do {
-            System.out.println("\n1 - Novo Pedido");
-            System.out.println("2 - Atender Pedido");
-            System.out.println("3 - Cancelar Pedido");
-            System.out.println("4 - Restaurar Pedido");
+            System.out.println("\n1 - Novo ATV1.Pedido");
+            System.out.println("2 - Atender ATV1.Pedido");
+            System.out.println("3 - Cancelar ATV1.Pedido");
+            System.out.println("4 - Restaurar ATV1.Pedido");
             System.out.println("5 - Mostrar Pendentes");
             System.out.println("6 - Mostrar Cancelados");
             System.out.println("0 - Sair");
