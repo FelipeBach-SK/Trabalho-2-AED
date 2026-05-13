@@ -74,4 +74,4 @@ public class MainATV1 {
 
         sc.close();
     }
-}1
+}
